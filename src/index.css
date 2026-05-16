@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", serif;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-rose-primary: #ff2d55;
+  --color-rose-glow: #ff4d6d;
+  --color-cosmic-dark: #0a0508;
+  --color-cosmic-accent: #4a0412;
+}
+
+@layer base {
+  body {
+    @apply bg-cosmic-dark text-white font-sans selection:bg-rose-primary/30;
+  }
+}
+
+.galaxy-bg {
+  @apply fixed inset-0 pointer-events-none;
+  background: radial-gradient(circle at 70% 30%, #2b0810 0%, transparent 50%), 
+              radial-gradient(circle at 20% 80%, #1a0509 0%, transparent 40%);
+  z-index: -2;
+}
+
+.petal-static {
+  @apply absolute pointer-events-none opacity-60;
+  background: linear-gradient(45deg, #ff4d6d, #5c0a1a);
+  border-radius: 100% 0% 100% 0%;
+  filter: blur(1px);
+  z-index: -1;
+}
+
+.glass {
+  @apply bg-white/3 backdrop-blur-xl border border-white/8;
+  border-radius: 24px;
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(255, 45, 85, 0.6);
+}
+
+.rose-gradient {
+  background: radial-gradient(circle at center, #ff2d55 0%, #8b0000 70%, #30010a 100%);
+}
+
+.rose-core {
+  @apply relative rounded-full flex items-center justify-center;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, #ff2d55 0%, #8b0000 70%, #30010a 100%);
+  box-shadow: 0 0 80px rgba(255, 45, 85, 0.4), inset 0 0 40px rgba(0,0,0,0.5);
+}
+
+.rose-layer {
+  @apply absolute border-2 border-rose-primary/30;
+  border-radius: 45% 55% 45% 55%;
+  transform: rotate(45deg);
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}

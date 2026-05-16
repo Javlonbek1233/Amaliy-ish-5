@@ -1,0 +1,6 @@
+{
+  "name": "RoseGalaxy",
+  "description": "A magical, cinematic rose universe experience with AI-powered interactions and interactive galleries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
